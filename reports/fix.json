@@ -1,0 +1,9134 @@
+{
+  "site": "https://sulis.brighton.sda.realtor.id",
+  "generated": "2026-12-10",
+  "items": [
+    {
+      "url": "/a-yani-regency-surabaya-selatan",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/adenia-puri-safira-regency-surabaya-barat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/alam-bukit-raya-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/alamuda-surabaya-selatan",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/alana-cemandi-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/alana-hills-regency-driyorejo-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/alana-regency-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/alana-regency-tambak-oso-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/alena-puri-safira-regency-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/alexandria-essence-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/amartha-safira-cluster-baggary-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/amartha-safira-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/ambrossia-residence-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/amesta-living-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/andalusia-regency-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/anggrek-mas-mojokerto",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/apartemen/arc-100-surabaya-utara",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/apartemen/belleview-apartemen-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/apartemen/bess-mansion-surabaya-pusat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/apartemen/citraland-vittorio-surabaya-barat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/apartemen/darmo-hill-surabaya-selatan",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/apartemen/grand-darmahusada-lagoon-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/apartemen/grand-sagara-surabaya-selatan",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/apartemen/green-apartemen-batu",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/apartemen/gunawangsa-gresik-superblock-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/apartemen/gunawangsa-tidar-surabaya-pusat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/apartemen/icon-mall-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/apartemen/kyo-society-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/apartemen/praxis-surabaya-pusat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/apartemen/sumatra-36-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/apartemen/suncity-residence-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/apartemen/tamansari-prospero-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/apartemen/the-rosebay-surabaya-selatan",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/apartemen/the-trans-icon-surabaya-selatan",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/araya-tahap-1-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/arc-100-surabaya-utara",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/ardenville-residence-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/astonia-parkview-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/aurora-graha-natura-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/banjar-mukti-residence-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/bayleaf-residence-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/belleview-apartemen-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/bess-mansion-surabaya-pusat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/beverly-avenue-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/bhayangkara-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/blukid-3-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/blukid-residence-1-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/bluru-permai-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/bp-wetan-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/bukit-palma-citraland-surabaya-barat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/bumi-candi-asri-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/bumi-citra-fajar-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/bumi-papan-selaras-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/bumi-sedati-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/bunder-asri-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/candramas-sedati-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/casa-regency-cangkringsari-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/casa-veranza-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/central-industrial-park-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/central-park-juanda-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/central-park-merr-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/central-park-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/cerme-apsari-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/cerme-indah-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/chofa-surabaya-barat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/citra-amanda-garden-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/citra-fajar-golf-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/citra-garden-malang-malang",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/citra-garden-sidoarjo-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/citra-harmoni-sidoarjo-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/citra-harmoni-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/citra-perzada-regency-pasuruan",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/citra-sentosa-surabaya-barat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/citraland-kedamean-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/citraland-northwest-surabaya-barat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/citraland-surabaya-barat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/citraland-vittorio-surabaya-barat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/clover-ville-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/crown-city-residence-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/darmo-hill-surabaya-selatan",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/dascoland-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/de-naila-village-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/delta-sari-regency-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/deltasari-indah-sidoarjo-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/dian-regency-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/driyorejo-kencana-permai-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/eastern-park-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/emerald-village-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/evergreen-regency-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/florencia-regency-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/forest-cerme-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/forest-mansion-surabaya-barat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/forte-industrial-complex-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/gading-fajar-1-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/gading-fajar-2-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/gading-intan-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/ganara-city-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/gedangan-indah-asri-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/giri-asri-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/golden-berry-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/golden-east-kebomas-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/golden-east-residence-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/golf-avanue-citraland-surabaya-barat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/googling-village-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/graha-asri-sukodono-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/graha-bunder-asri-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/graha-family-surabaya-selatan",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/graha-golf-luxe-graha-family-surabaya-selatan",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/graha-kembangan-asri-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/graha-kota-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/graha-mutiara-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/graha-natura-surabaya-barat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/graha-persada-indah-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/graha-pesona-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/graha-tirta-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/grand-alana-regency-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/grand-cerme-regency-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/grand-darmahusada-lagoon-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/grand-delta-sari-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/grand-east-residence-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/grand-eastwood-citraland-surabaya-barat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/grand-everest-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/grand-hamlet-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/grand-harvest-surabaya-selatan",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/grand-prasung-indah-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/grand-sagara-surabaya-selatan",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/grand-salt-village-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/grand-soetomo-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/grand-sunrise-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/grand-surya-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/grand-verona-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/grand-vivo-surabaya-barat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/grandharvest-farmington-surabaya-selatan",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/green-apartemen-batu",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/green-garden-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/green-hill-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/green-lake-wonorejo-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/green-mansion-juanda-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/green-mansion-residence-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/green-park-residence-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/greenhill-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/greenlake-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/greenland-residence-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/greenville-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/gresik-kota-mas-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/gresik-regency-gkb-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/griya-candi-asri-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/griya-candra-mas-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/griya-citra-asri-1-surabaya-barat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/griya-lestari-indah-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/griya-surabaya-asri-surabaya-barat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/griya-taman-asri-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/griya-wage-asri-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/gudang/central-industrial-park-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/gudang/dascoland-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/gudang/driyorejo-kencana-permai-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/gudang/forte-industrial-complex-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/gudang/kl-biz-hub-malang",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/gudang/legundi-biz-park-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/gudang/panca-bizpark-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/gudang/pergudangan-bumi-benowo-surabaya-barat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/gudang/safe-n-lock-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/gudang/sirie-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/gudang/tritan-hub-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/gudang/zuma-bizpark-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/gunawangsa-gresik-superblock-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/gunawangsa-tidar-surabaya-pusat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/gunung-sari-indah-surabaya-selatan",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/habitat-by-kingspark-batu",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/harbour-9-bussines-district-surabaya-utara",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/hasbanna-land-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/heavenland-park-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/hotel/taman-melati-merr-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/icon-mall-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/",
+      "score": 80,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/isen-surabaya-barat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/jade-hamlet-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/jade-sudimoro-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/jaya-harmoni-sidoarjo-2",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/jaya-harmoni-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/jayaland-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/jenggolo-asri-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/jess-residence-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/jivana-homes-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/juanda-city-park-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/juanda-harapan-permai-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/juanda-regency-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/kahuripan-nirwana-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/kahuripan-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/kantor/voza-surabaya-barat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/kavling/clover-ville-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/kembangan-regency-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/kl-biz-hub-malang",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/kota-baru-driyorejo-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/kota-damai-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/kyo-society-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/la-diva-green-hill-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/laguna-regency-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/larangan-mega-asri-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/lebak-indah-regency-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/legundi-biz-park-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/lembah-harapan-surabaya-barat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/lestari-indah-cluster-pinoa-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/london-park-avenue-surabaya-barat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/maharaja-residence-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/mansion-nine-surabaya-barat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/margorejo-indah-surabaya-selatan",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/maura-garden-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/maura-javana-cerme-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/menteng-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/millenia-hills-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/mitra-wonokoyo-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/mutiara-citra-asri-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/mutiara-citra-graha-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/mutiara-city-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/mutiara-regency-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/natura-residence-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/new-greenhill-residence-2-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/nilaya-resort-residences-batu",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/nirwana-executive-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/nirwana-regency-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/oasia-moca-vrbana-by-dian-istana-surabaya-selatan",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/oma-pesona-buduran-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/orchid-regency-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/osaka-blossom-cilik-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/pakal-residence-surabaya-barat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/pakuwon-city-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/panca-bizpark-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/panorama-garden-malang",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/pantai-mentari-surabaya-utara",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/park-royal-recency-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/pasuruan-anggun-sejahtera-pasuruan",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/pergudangan-bumi-benowo-surabaya-barat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/permata-juanda-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/permata-kwangsan-residence-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/permata-safira-regency-surabaya-barat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/permata-sukodono-raya-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/perum-mandiri-residence-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/perumahan/a-yani-regency-surabaya-selatan",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/adenia-puri-safira-regency-surabaya-barat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/alam-bukit-raya-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/alamuda-surabaya-selatan",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/alana-cemandi-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/alana-hills-regency-driyorejo-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/alana-regency-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/alana-regency-tambak-oso-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/alena-puri-safira-regency-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/alexandria-essence-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/amartha-safira-cluster-baggary-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/amartha-safira-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/ambrossia-residence-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/amesta-living-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/andalusia-regency-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/anggrek-mas-mojokerto",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/araya-tahap-1-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/ardenville-residence-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/astonia-parkview-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/banjar-mukti-residence-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/bayleaf-residence-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/beverly-avenue-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/bhayangkara-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/blukid-3-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/blukid-residence-1-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/bluru-permai-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/bp-wetan-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/bukit-palma-citraland-surabaya-barat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/bumi-candi-asri-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/bumi-citra-fajar-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/bumi-papan-selaras-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/bumi-sedati-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/bunder-asri-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/candramas-sedati-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/casa-regency-cangkringsari-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/casa-veranza-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/central-park-juanda-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/central-park-merr-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/central-park-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/cerme-apsari-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/cerme-indah-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/chofa-surabaya-barat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/citra-amanda-garden-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/citra-fajar-golf-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/citra-garden-malang-malang",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/citra-garden-sidoarjo-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/citra-harmoni-sidoarjo-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/citra-harmoni-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/citra-perzada-regency-pasuruan",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/citra-sentosa-surabaya-barat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/citraland-kedamean-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/citraland-northwest-surabaya-barat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/citraland-surabaya-barat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/crown-city-residence-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/de-naila-village-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/delta-sari-regency-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/deltasari-indah-sidoarjo-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/dian-regency-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/eastern-park-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/emerald-village-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/evergreen-regency-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/florencia-regency-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/forest-cerme-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/forest-mansion-surabaya-barat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/gading-fajar-1-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/gading-fajar-2-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/gading-intan-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/ganara-city-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/gedangan-indah-asri-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/giri-asri-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/golden-berry-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/golden-east-kebomas-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/golden-east-residence-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/golf-avanue-citraland-surabaya-barat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/googling-village-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/graha-asri-sukodono-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/graha-bunder-asri-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/graha-family-surabaya-selatan",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/graha-kembangan-asri-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/graha-kota-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/graha-mutiara-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/graha-natura-surabaya-barat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/graha-persada-indah-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/graha-pesona-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/graha-tirta-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/grand-alana-regency-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/grand-cerme-regency-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/grand-delta-sari-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/grand-east-residence-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/grand-eastwood-citraland-surabaya-barat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/grand-everest-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/grand-hamlet-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/grand-harvest-surabaya-selatan",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/grand-prasung-indah-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/grand-salt-village-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/grand-soetomo-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/grand-sunrise-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/grand-surya-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/grand-verona-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/grand-vivo-surabaya-barat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/grandharvest-farmington-surabaya-selatan",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/green-garden-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/green-hill-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/green-lake-wonorejo-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/green-mansion-juanda-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/green-mansion-residence-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/green-park-residence-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/greenhill-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/greenlake-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/greenland-residence-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/greenville-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/gresik-kota-mas-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/gresik-regency-gkb-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/griya-candi-asri-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/griya-candra-mas-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/griya-citra-asri-1-surabaya-barat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/griya-lestari-indah-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/griya-surabaya-asri-surabaya-barat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/griya-taman-asri-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/griya-wage-asri-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/gunung-sari-indah-surabaya-selatan",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/habitat-by-kingspark-batu",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/hasbanna-land-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/heavenland-park-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/isen-surabaya-barat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/jade-hamlet-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/jade-sudimoro-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/jaya-harmoni-sidoarjo-2",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/jaya-harmoni-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/jayaland-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/jenggolo-asri-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/jess-residence-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/jivana-homes-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/juanda-city-park-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/juanda-harapan-permai-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/juanda-regency-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/kahuripan-nirwana-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/kahuripan-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/kembangan-regency-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/kota-baru-driyorejo-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/kota-damai-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/la-diva-green-hill-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/laguna-regency-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/larangan-mega-asri-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/lebak-indah-regency-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/lembah-harapan-surabaya-barat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/lestari-indah-cluster-pinoa-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/maharaja-residence-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/mansion-nine-surabaya-barat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/margorejo-indah-surabaya-selatan",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/maura-garden-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/maura-javana-cerme-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/menteng-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/millenia-hills-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/mitra-wonokoyo-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/mutiara-citra-asri-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/mutiara-citra-graha-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/mutiara-city-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/mutiara-regency-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/natura-residence-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/new-greenhill-residence-2-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/nirwana-executive-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/nirwana-regency-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/oma-pesona-buduran-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/orchid-regency-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/osaka-blossom-cilik-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/pakal-residence-surabaya-barat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/pakuwon-city-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/panorama-garden-malang",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/pantai-mentari-surabaya-utara",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/park-royal-recency-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/pasuruan-anggun-sejahtera-pasuruan",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/permata-juanda-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/permata-kwangsan-residence-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/permata-safira-regency-surabaya-barat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/permata-sukodono-raya-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/perum-mandiri-residence-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/perumtas-3-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/pesona-alam-regency-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/pesona-candi-pasuruan",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/pesona-mutiara-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/pesona-permata-gading-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/pesona-residence-mojokerto",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/pesona-sari-residence-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/pesona-sekar-gading-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/pesona-sukodono-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/pesona-wahidin-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/pondok-benowo-indah-surabaya-barat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/pondok-jati-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/pondok-mutiara-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/pondok-nirwana-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/pondok-permata-suci-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/pondok-sedati-asri-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/pondok-tjandra-indah-cluster-opal-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/pondok-tjandra-indah-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/pratama-estate-surabaya-selatan",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/prima-garden-estate-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/prime-park-residence-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/puri-88-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/puri-galaxy-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/puri-indah-ketintang-surabaya-selatan",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/puri-indah-sidoarjo-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/puri-safira-regency-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/puri-surya-jaya-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/puri-taman-asri-surabaya-selatan",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/puri-teratai-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/purimas-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/rifera-townhouse-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/riverfront-urban-resort-malang",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/royal-dharma-husada-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/royal-emran-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/royal-pandaan-pasuruan",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/royal-residence-surabaya-selatan",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/ruha-permata-green-manganti-regency-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/safira-garden-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/safira-juanda-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/sakala-resort-style-living-malang",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/sapphire-residence-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/sekar-gading-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/sekardangan-indah-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/sentra-point-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/serenity-at-the-hill-citraland-tidar-malang-malang",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/shanaya-puri-safira-regency-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/shoji-land-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/sidokare-asri-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/simpang-darmo-permai-selatan-surabaya-barat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/southwood-townhomes-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/spring-garden-mutiara-regency-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/spring-residence-sidoarjo-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/springville-residence-surabaya-utara",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/sukolilo-dian-regency-ii-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/surya-breeze-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/surya-jumputrejo-regency-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/swp-residence-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/taman-anggun-sejahtera-6-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/taman-dhika-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/taman-indah-regency-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/taman-jenggala-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/taman-krian-regency-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/taman-pondok-jati-boulevard-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/taman-pondok-jati-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/taman-pondok-legi-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/taman-sukodono-regency-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/taman-tiara-regency-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/taman-wisata-regency-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/terrania-living-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/the-anvaya-juanda-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/the-grand-kenjeran-akeno-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/the-grand-kenjeran-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/the-jivana-homes-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/the-oso-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/the-savana-regency-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/the-taman-dayu-horizon-89-pasuruan",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/the-taman-dhika-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/thegrove-by-forest-mansion-surabaya-barat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/wahyu-taman-sarirogo-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/wellington-park-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/wiguna-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/wisata-bukit-mas-paddington-surabaya-selatan",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/wisata-bukit-mas-surabaya-barat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/wisma-mukti-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/wisma-permai-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/wisma-sarinadi-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumahan/yani-residence-surabaya-selatan",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/perumtas-3-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/pesona-alam-regency-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/pesona-candi-pasuruan",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/pesona-mutiara-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/pesona-permata-gading-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/pesona-residence-mojokerto",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/pesona-sari-residence-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/pesona-sekar-gading-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/pesona-sukodono-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/pesona-wahidin-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/pondok-benowo-indah-surabaya-barat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/pondok-jati-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/pondok-mutiara-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/pondok-nirwana-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/pondok-permata-suci-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/pondok-sedati-asri-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/pondok-tjandra-indah-cluster-opal-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/pondok-tjandra-indah-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/pratama-estate-surabaya-selatan",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/praxis-surabaya-pusat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/prima-garden-estate-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/prime-park-residence-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/puri-88-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/puri-galaxy-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/puri-indah-ketintang-surabaya-selatan",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/puri-indah-sidoarjo-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/puri-safira-regency-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/puri-surya-jaya-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/puri-taman-asri-surabaya-selatan",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/puri-teratai-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/purimas-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/regency-one-babatan-pantai-surabaya-utara",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/resort/nilaya-resort-residences-batu",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/rifera-townhouse-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/rivera-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/riverfront-urban-resort-malang",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/royal-dharma-husada-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/royal-emran-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/royal-pandaan-pasuruan",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/royal-residence-surabaya-selatan",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/ruha-permata-green-manganti-regency-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/ruko-gudang/suncity-biz-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/ruko/aurora-graha-natura-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/ruko/harbour-9-bussines-district-surabaya-utara",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/ruko/london-park-avenue-surabaya-barat",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/ruko/regency-one-babatan-pantai-surabaya-utara",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/ruko/rivera-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/ruko/soho-citraland-nsw-driyorejo-cbd-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/ruko/tierra-surabaya-selatan",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/rumah-kavling/oasia-moca-vrbana-by-dian-istana-surabaya-selatan",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/rumah-ruko/skyville-sidoarjo",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/rumah-ruko/the-new-south-west-city-by-ciputra-at-cbd-driyorejo-gresik",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/rumah-villa/the-oz-australian-city-of-malang-malang",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/rumah-villa/the-taman-dayu-pasuruan",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/rumah-villa/wonderhouz-riverside-malang",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/safe-n-lock-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/safira-garden-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/safira-juanda-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/sakala-resort-style-living-malang",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/sapphire-residence-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/sekar-gading-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/sekardangan-indah-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/sentra-point-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/serenity-at-the-hill-citraland-tidar-malang-malang",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/shanaya-puri-safira-regency-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/shoji-land-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/sidokare-asri-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/simpang-darmo-permai-selatan-surabaya-barat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/sirie-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/skyville-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/soho-citraland-nsw-driyorejo-cbd-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/southwood-townhomes-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/spring-garden-mutiara-regency-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/spring-residence-sidoarjo-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/springville-residence-surabaya-utara",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/sukolilo-dian-regency-ii-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/sumatra-36-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/suncity-biz-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/suncity-residence-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/surya-breeze-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/surya-jumputrejo-regency-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/swp-residence-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-1-000-000-000/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-1-100-000-000/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-1-200-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-1-250-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-1-262-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-1-310-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-1-450-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-1-500-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-1-550-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-1-750-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-1-800-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-1-900-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-100-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-11-000-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-2-000-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-2-100-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-2-200-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-2-500-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-2-900-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-200-000-000/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-225-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-240-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-250-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-275-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-3-000-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-3-600-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-300-000-000/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-325-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-326-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-350-000-000/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-360-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-368-500-111/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-380-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-395-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-400-000-000/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-410-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-435-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-440-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-450-000-000/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-470-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-475-000-000/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-480-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-485-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-5-200-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-5-300-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-500-000-000/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-530-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-535-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-550-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-575-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-580-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-590-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-600-000-000/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-604-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-650-000-000/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-7-500-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-700-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-750-000-000/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-759-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-800-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-825-500-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-850-000-000/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-880-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-900-000-000/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-950-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-965-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tag/termurah-rp-980-000-000/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/taman-anggun-sejahtera-6-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/taman-dhika-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/taman-indah-regency-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/taman-jenggala-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/taman-krian-regency-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/taman-melati-merr-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/taman-pondok-jati-boulevard-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/taman-pondok-jati-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/taman-pondok-legi-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/taman-sukodono-regency-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/taman-tiara-regency-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/taman-wisata-regency-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/tamansari-prospero-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/tanah/graha-golf-luxe-graha-family-surabaya-selatan",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/terrania-living-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/the-anvaya-juanda-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/the-grand-kenjeran-akeno-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/the-grand-kenjeran-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/the-jivana-homes-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/the-new-south-west-city-by-ciputra-at-cbd-driyorejo-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/the-oso-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/the-oz-australian-city-of-malang-malang",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/the-rosebay-surabaya-selatan",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/the-savana-regency-gresik",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/the-taman-dayu-horizon-89-pasuruan",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/the-taman-dayu-pasuruan",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/the-taman-dhika-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/the-trans-icon-surabaya-selatan",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/thegrove-by-forest-mansion-surabaya-barat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/tierra-surabaya-selatan",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/tritan-hub-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/villa-eidelweis-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/villa/eidelweis-surabaya-timur",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/voza-surabaya-barat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wahyu-taman-sarirogo-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wellington-park-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wiguna-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wisata-bukit-mas-paddington-surabaya-selatan",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wisata-bukit-mas-surabaya-barat",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wisma-mukti-surabaya-timur",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wisma-permai-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wisma-sarinadi-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wonderhouz-riverside-malang",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-content/uploads/wp-sheet-editor-universal-sheet/logs/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-content/uploads/wp-sheet-editor-universal-sheet/queues/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/yani-residence-surabaya-selatan",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/zuma-bizpark-sidoarjo",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    }
+  ]
+}

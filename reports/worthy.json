@@ -1,0 +1,2382 @@
+{
+  "site": "https://sulis.brighton.sda.realtor.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/agen/",
+      "score": 85
+    },
+    {
+      "url": "/apartemen/",
+      "score": 90
+    },
+    {
+      "url": "/category/apartemen/arc-100/",
+      "score": 82
+    },
+    {
+      "url": "/category/apartemen/belleview-apartemen/",
+      "score": 82
+    },
+    {
+      "url": "/category/apartemen/bess-mansion/",
+      "score": 82
+    },
+    {
+      "url": "/category/apartemen/citraland-vittorio/",
+      "score": 82
+    },
+    {
+      "url": "/category/apartemen/darmo-hill/",
+      "score": 82
+    },
+    {
+      "url": "/category/apartemen/dascoland/",
+      "score": 82
+    },
+    {
+      "url": "/category/apartemen/driyorejo-kencana-permai/",
+      "score": 82
+    },
+    {
+      "url": "/category/apartemen/grand-darmahusada-lagoon/",
+      "score": 82
+    },
+    {
+      "url": "/category/apartemen/grand-sagara/",
+      "score": 82
+    },
+    {
+      "url": "/category/apartemen/green-apartemen/",
+      "score": 82
+    },
+    {
+      "url": "/category/apartemen/gunawangsa-gresik-superblock/",
+      "score": 82
+    },
+    {
+      "url": "/category/apartemen/gunawangsa-tidar/",
+      "score": 82
+    },
+    {
+      "url": "/category/apartemen/icon-mall/",
+      "score": 82
+    },
+    {
+      "url": "/category/apartemen/",
+      "score": 87
+    },
+    {
+      "url": "/category/apartemen/kyo-society/",
+      "score": 82
+    },
+    {
+      "url": "/category/apartemen/praxis/",
+      "score": 82
+    },
+    {
+      "url": "/category/apartemen/sumatra-36/",
+      "score": 82
+    },
+    {
+      "url": "/category/apartemen/suncity-residence/",
+      "score": 82
+    },
+    {
+      "url": "/category/apartemen/tamansari-prospero/",
+      "score": 82
+    },
+    {
+      "url": "/category/apartemen/the-rosebay/",
+      "score": 82
+    },
+    {
+      "url": "/category/apartemen/the-trans-icon/",
+      "score": 82
+    },
+    {
+      "url": "/category/gudang/central-industrial-park/",
+      "score": 82
+    },
+    {
+      "url": "/category/gudang/forte-industrial-complex/",
+      "score": 82
+    },
+    {
+      "url": "/category/gudang/",
+      "score": 87
+    },
+    {
+      "url": "/category/gudang/kl-biz-hub/",
+      "score": 82
+    },
+    {
+      "url": "/category/gudang/legundi-biz-park/",
+      "score": 82
+    },
+    {
+      "url": "/category/gudang/panca-bizpark/",
+      "score": 82
+    },
+    {
+      "url": "/category/gudang/pergudangan-bumi-benowo/",
+      "score": 82
+    },
+    {
+      "url": "/category/gudang/safe-n-lock/",
+      "score": 82
+    },
+    {
+      "url": "/category/gudang/sirie/",
+      "score": 82
+    },
+    {
+      "url": "/category/gudang/tritan-hub/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-021-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-078-360-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-100-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-140-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-150-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-156-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-185-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-190-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-198-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-200-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-201-121-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-203-187-096/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-210-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-220-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-250-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-295-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-300-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-315-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-350-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-396-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-400-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-450-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-500-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-593-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-600-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-650-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-700-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-733-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-750-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-800-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-850-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-900-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-1-000-000-000/rp-1-950-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-10-500-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-10-500-000-000/rp-11-000-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-10-500-000-000/rp-12-000-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-10-500-000-000/rp-13-800-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-10-500-000-000/rp-13-900-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-10-500-000-000/rp-14-000-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-10-500-000-000/rp-14-500-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-10-500-000-000/rp-15-000-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-10-500-000-000/rp-25-000-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-10-500-000-000/rp-32-500-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-10-500-000-000/rp-32-600-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-10-500-000-000/rp-65-000-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-100-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-100-000-000/rp-130-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-100-000-000/rp-150-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-100-000-000/rp-180-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-2-000-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-2-000-000-000/rp-2-145-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-2-000-000-000/rp-2-148-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-2-000-000-000/rp-2-178-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-2-000-000-000/rp-2-200-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-2-000-000-000/rp-2-250-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-2-000-000-000/rp-2-300-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-2-000-000-000/rp-2-350-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-2-000-000-000/rp-2-400-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-2-000-000-000/rp-2-499-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-2-000-000-000/rp-2-500-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-2-000-000-000/rp-2-600-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-2-000-000-000/rp-2-680-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-2-000-000-000/rp-2-700-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-2-000-000-000/rp-2-750-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-2-000-000-000/rp-2-800-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-2-000-000-000/rp-2-900-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-2-000-000-000/rp-2-990-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-200-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-200-000-000/rp-225-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-200-000-000/rp-250-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-200-000-000/rp-275-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-200-000-000/rp-278-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-200-000-000/rp-295-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-200-000-000/rp-298-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-3-000-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-3-000-000-000/rp-3-100-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-3-000-000-000/rp-3-250-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-3-000-000-000/rp-3-300-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-3-000-000-000/rp-3-350-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-3-000-000-000/rp-3-450-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-3-000-000-000/rp-3-500-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-3-000-000-000/rp-3-690-475-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-3-000-000-000/rp-3-700-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-3-000-000-000/rp-310-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-300-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-300-000-000/rp-320-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-300-000-000/rp-325-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-300-000-000/rp-330-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-300-000-000/rp-340-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-300-000-000/rp-350-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-300-000-000/rp-350-140-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-300-000-000/rp-360-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-300-000-000/rp-370-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-300-000-000/rp-375-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-300-000-000/rp-380-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-300-000-000/rp-398-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-4-000-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-4-000-000-000/rp-4-350-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-4-000-000-000/rp-4-499-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-4-000-000-000/rp-4-500-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-4-000-000-000/rp-4-750-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-400-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-400-000-000/rp-419-900-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-400-000-000/rp-420-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-400-000-000/rp-435-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-400-000-000/rp-450-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-400-000-000/rp-451-500-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-400-000-000/rp-465-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-400-000-000/rp-470-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-400-000-000/rp-475-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-400-000-000/rp-476-500-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-400-000-000/rp-480-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-400-000-000/rp-485-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-400-000-000/rp-493-000-444/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-5-000-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-5-000-000-000/rp-5-400-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-5-000-000-000/rp-5-500-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-5-000-000-000/rp-5-800-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-5-000-000-000/rp-5-900-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-5-000-000-000/rp-5-945-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-500-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-500-000-000/rp-500-500-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-500-000-000/rp-515-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-500-000-000/rp-550-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-500-000-000/rp-574-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-6-000-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-6-000-000-000/rp-6-200-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-6-000-000-000/rp-6-500-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-6-000-000-000/rp-6-700-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-600-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-600-000-000/rp-14-750-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-600-000-000/rp-625-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-600-000-000/rp-630-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-600-000-000/rp-640-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-600-000-000/rp-650-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-600-000-000/rp-660-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-600-000-000/rp-665-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-600-000-000/rp-695-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-600-000-000/rp-699-999-999/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-62-000-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-7-000-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-7-000-000-000/rp-7-500-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-7-000-000-000/rp-7-950-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-7-000-000-000/rp-7-988-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-70-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-700-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-700-000-000/rp-720-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-700-000-000/rp-731-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-700-000-000/rp-750-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-700-000-000/rp-770-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-700-000-000/rp-775-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-700-000-000/rp-780-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-700-000-000/rp-785-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-700-000-000/rp-788-870-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-700-000-000/rp-790-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-8-000-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-8-000-000-000/rp-8-500-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-8-000-000-000/rp-8-750-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-800-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-800-000-000/rp-850-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-800-000-000/rp-864-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-800-000-000/rp-880-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-800-000-000/rp-888-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-9-000-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-900-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-900-000-000/rp-925-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-900-000-000/rp-940-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-900-000-000/rp-950-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-max/rp-900-000-000/rp-952-000-892/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-900-000-000/rp-960-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-max/rp-900-000-000/rp-970-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-1-000-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-1-100-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-1-200-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-1-250-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-1-262-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-1-310-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-1-450-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-1-500-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-1-550-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-1-750-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-1-800-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-1-900-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-100-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-11-000-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-2-000-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-2-100-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-2-200-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-2-500-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-2-900-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-200-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-225-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-240-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-250-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-275-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-3-000-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-3-600-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-300-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-325-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-326-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-350-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-360-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-368-500-111/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-380-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-395-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-400-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-410-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-435-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-440-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-450-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-470-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-475-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-480-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-485-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-5-200-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-5-300-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-500-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-530-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-535-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-550-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-575-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-580-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-590-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-600-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-604-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-650-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-7-500-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-700-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-750-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-759-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-800-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-825-500-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-850-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-880-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-900-000-000/",
+      "score": 87
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-950-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-965-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/harga-min/termurah-rp-980-000-000/",
+      "score": 82
+    },
+    {
+      "url": "/category/hotel/",
+      "score": 82
+    },
+    {
+      "url": "/category/hotel/taman-melati-merr/",
+      "score": 82
+    },
+    {
+      "url": "/category/kantor/",
+      "score": 82
+    },
+    {
+      "url": "/category/kantor/voza/",
+      "score": 82
+    },
+    {
+      "url": "/category/kavling/clover-ville/",
+      "score": 82
+    },
+    {
+      "url": "/category/kavling/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/a-yani-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/adenia-puri-safira-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/alam-bukit-raya/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/alamuda/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/alana-cemandi/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/alana-hills-regency-driyorejo/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/alana-regency-tambak-oso/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/alana-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/alena-puri-safira-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/alexandria-essence/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/amartha-safira-cluster-baggary/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/amartha-safira/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/ambrossia-residence/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/amesta-living/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/andalusia-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/anggrek-mas/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/araya-tahap-1/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/ardenville-residence/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/astonia-parkview/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/banjar-mukti-residence/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/bayleaf-residence/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/beverly-avenue/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/bhayangkara/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/blukid-3/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/blukid-residence-1/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/bp-wetan/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/bukit-palma-citraland/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/bumi-candi-asri/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/bumi-citra-fajar/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/bumi-papan-selaras/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/bumi-sedati/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/bunder-asri/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/candramas-sedati/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/casa-regency-cangkringsari/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/casa-veranza/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/central-park-juanda/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/central-park-merr/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/central-park/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/cerme-apsari/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/cerme-indah/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/chofa/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/citra-amanda-garden/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/citra-fajar-golf/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/citra-garden-malang/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/citra-garden-sidoarjo/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/citra-harmoni-sidoarjo/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/citra-harmoni/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/citra-perzada-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/citra-sentosa/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/citraland-kedamean/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/citraland-northwest/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/citraland/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/crown-city-residence/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/de-naila-village/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/delta-sari-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/deltasari-indah-sidoarjo/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/dian-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/eastern-park/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/emerald-village/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/evergreen-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/florencia-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/forest-cerme/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/forest-mansion/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/gading-fajar-1/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/gading-fajar-2/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/gading-intan/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/ganara-city/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/gedangan-indah-asri/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/giri-asri/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/golden-berry/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/golden-east-kebomas/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/golden-east-residence/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/golf-avanue-citraland/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/googling-village/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/graha-asri-sukodono/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/graha-bunder-asri/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/graha-family/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/graha-kembangan-asri/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/graha-kota/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/graha-mutiara/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/graha-natura/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/graha-persada-indah/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/graha-pesona/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/graha-tirta/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/grand-alana-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/grand-cerme-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/grand-delta-sari/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/grand-east-residence/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/grand-eastwood-citraland/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/grand-everest/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/grand-hamlet/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/grand-harvest/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/grand-prasung-indah/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/grand-salt-village/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/grand-soetomo/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/grand-sunrise/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/grand-surya/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/grand-verona/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/grand-vivo/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/grandharvest-farmington/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/green-garden/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/green-hill/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/green-lake-wonorejo/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/green-mansion-juanda/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/green-mansion-residence/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/green-park-residence/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/greenhill/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/greenlake/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/greenland-residence/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/greenville/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/gresik-kota-mas/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/gresik-regency-gkb/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/griya-candi-asri/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/griya-candra-mas/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/griya-citra-asri-1/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/griya-lestari-indah/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/griya-surabaya-asri/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/griya-taman-asri/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/griya-wage-asri/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/gunung-sari-indah/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/habitat-by-kingspark/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/hasbanna-land/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/heavenland-park/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/isen/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/jade-hamlet/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/jade-sudimoro/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/jaya-harmoni/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/jayaland/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/jenggolo-asri/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/jess-residence/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/jivana-homes/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/juanda-city-park/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/juanda-harapan-permai/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/juanda-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/kahuripan-nirwana/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/kahuripan/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/kembangan-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/kota-baru-driyorejo/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/kota-damai/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/la-diva-green-hill/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/laguna-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/larangan-mega-asri/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/lebak-indah-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/lembah-harapan/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/lestari-indah-cluster-pinoa/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/maharaja-residence/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/mansion-nine/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/margorejo-indah/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/maura-garden/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/maura-javana-cerme/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/menteng/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/millenia-hills/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/mitra-wonokoyo/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/mutiara-citra-asri/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/mutiara-citra-graha/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/mutiara-city/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/mutiara-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/natura-residence/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/new-greenhill-residence-2/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/nirwana-executive/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/nirwana-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/oma-pesona-buduran/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/orchid-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/osaka-blossom-cilik/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/pakal-residence/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/pakuwon-city/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/panorama-garden/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/pantai-mentari/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/park-royal-recency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/pasuruan-anggun-sejahtera/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/permata-juanda/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/permata-kwangsan-residence/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/permata-safira-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/permata-sukodono-raya/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/perum-mandiri-residence/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/perumtas-3/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/pesona-alam-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/pesona-candi/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/pesona-mutiara/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/pesona-permata-gading/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/pesona-residence/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/pesona-sari-residence/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/pesona-sekar-gading/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/pesona-sukodono/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/pesona-wahidin/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/pondok-benowo-indah/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/pondok-jati/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/pondok-mutiara/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/pondok-nirwana/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/pondok-permata-suci/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/pondok-sedati-asri/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/pondok-tjandra-indah-cluster-opal/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/pondok-tjandra-indah/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/pratama-estate/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/prima-garden-estate/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/prime-park-residence/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/puri-88/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/puri-galaxy/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/puri-indah-ketintang/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/puri-indah-sidoarjo/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/puri-safira-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/puri-surya-jaya/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/puri-taman-asri/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/puri-teratai/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/purimas/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/rifera-townhouse/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/riverfront-urban-resort/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/royal-dharma-husada/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/royal-emran/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/royal-pandaan/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/royal-residence/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/ruha-permata-green-manganti-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/safira-garden/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/safira-juanda/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/sakala-resort-style-living/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/sapphire-residence/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/sekar-gading/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/sekardangan-indah/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/sentra-point/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/serenity-at-the-hill-citraland-tidar-malang/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/shanaya-puri-safira-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/shoji-land/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/sidokare-asri/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/simpang-darmo-permai-selatan/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/southwood-townhomes/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/spring-garden-mutiara-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/spring-residence-sidoarjo/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/springville-residence/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/sukolilo-dian-regency-ii/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/surya-breeze/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/surya-jumputrejo-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/swp-residence/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/taman-anggun-sejahtera-6/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/taman-dhika/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/taman-indah-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/taman-jenggala/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/taman-krian-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/taman-pondok-jati-boulevard/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/taman-pondok-jati/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/taman-pondok-legi/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/taman-sukodono-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/taman-tiara-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/taman-wisata-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/terrania-living/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/the-anvaya-juanda/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/the-grand-kenjeran-akeno/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/the-grand-kenjeran/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/the-jivana-homes/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/the-oso/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/the-savana-regency/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/the-taman-dayu-horizon-89/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/the-taman-dhika/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/thegrove-by-forest-mansion/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/wahyu-taman-sarirogo/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/wellington-park/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/wiguna/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/wisata-bukit-mas-paddington/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/wisata-bukit-mas/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/wisma-mukti/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/wisma-permai/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/wisma-sarinadi/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/yani-residence/",
+      "score": 82
+    },
+    {
+      "url": "/category/perumahan/zuma-bizpark/",
+      "score": 82
+    },
+    {
+      "url": "/category/resort/",
+      "score": 82
+    },
+    {
+      "url": "/category/resort/nilaya-resort-residences/",
+      "score": 82
+    },
+    {
+      "url": "/category/ruko-gudang/",
+      "score": 82
+    },
+    {
+      "url": "/category/ruko/aurora-graha-natura/",
+      "score": 82
+    },
+    {
+      "url": "/category/ruko/harbour-9-bussines-district/",
+      "score": 82
+    },
+    {
+      "url": "/category/ruko/",
+      "score": 87
+    },
+    {
+      "url": "/category/ruko/london-park-avenue/",
+      "score": 82
+    },
+    {
+      "url": "/category/ruko/regency-one-babatan-pantai/",
+      "score": 82
+    },
+    {
+      "url": "/category/ruko/rivera/",
+      "score": 82
+    },
+    {
+      "url": "/category/ruko/soho-citraland-nsw-driyorejo-cbd/",
+      "score": 82
+    },
+    {
+      "url": "/category/ruko/suncity-biz/",
+      "score": 82
+    },
+    {
+      "url": "/category/ruko/tierra/",
+      "score": 82
+    },
+    {
+      "url": "/category/rumah-kavling/",
+      "score": 82
+    },
+    {
+      "url": "/category/rumah-kavling/oasia-moca-vrbana-by-dian-istana/",
+      "score": 82
+    },
+    {
+      "url": "/category/rumah-ruko/",
+      "score": 82
+    },
+    {
+      "url": "/category/rumah-ruko/skyville/",
+      "score": 82
+    },
+    {
+      "url": "/category/rumah-ruko/the-new-south-west-city-by-ciputra-at-cbd-driyorejo/",
+      "score": 82
+    },
+    {
+      "url": "/category/rumah-villa/",
+      "score": 87
+    },
+    {
+      "url": "/category/rumah-villa/the-oz-australian-city-of-malang/",
+      "score": 82
+    },
+    {
+      "url": "/category/rumah-villa/the-taman-dayu/",
+      "score": 82
+    },
+    {
+      "url": "/category/rumah-villa/wonderhouz-riverside/",
+      "score": 82
+    },
+    {
+      "url": "/category/rumah/",
+      "score": 87
+    },
+    {
+      "url": "/category/tanah-kavling/graha-golf-luxe-graha-family/",
+      "score": 82
+    },
+    {
+      "url": "/category/tanah-kavling/",
+      "score": 82
+    },
+    {
+      "url": "/category/villa/",
+      "score": 82
+    },
+    {
+      "url": "/category/villa/villa-eidelweis/",
+      "score": 82
+    },
+    {
+      "url": "/category/wilayah/gresik/",
+      "score": 87
+    },
+    {
+      "url": "/category/wilayah/malang/batu/",
+      "score": 87
+    },
+    {
+      "url": "/category/wilayah/malang/",
+      "score": 87
+    },
+    {
+      "url": "/category/wilayah/mojokerto/",
+      "score": 82
+    },
+    {
+      "url": "/category/wilayah/pasuruan/",
+      "score": 87
+    },
+    {
+      "url": "/category/wilayah/sidoarjo/bluru-permai/",
+      "score": 82
+    },
+    {
+      "url": "/category/wilayah/sidoarjo/",
+      "score": 87
+    },
+    {
+      "url": "/category/wilayah/surabaya/barat/",
+      "score": 87
+    },
+    {
+      "url": "/category/wilayah/surabaya/pusat/",
+      "score": 87
+    },
+    {
+      "url": "/category/wilayah/surabaya/selatan/",
+      "score": 87
+    },
+    {
+      "url": "/category/wilayah/surabaya/timur/",
+      "score": 87
+    },
+    {
+      "url": "/category/wilayah/surabaya/utara/",
+      "score": 87
+    },
+    {
+      "url": "/gresik/",
+      "score": 90
+    },
+    {
+      "url": "/gudang/",
+      "score": 90
+    },
+    {
+      "url": "/kantor/",
+      "score": 90
+    },
+    {
+      "url": "/kontak/",
+      "score": 82
+    },
+    {
+      "url": "/listing-properti/",
+      "score": 90
+    },
+    {
+      "url": "/mojokerto/",
+      "score": 90
+    },
+    {
+      "url": "/pasuruan/",
+      "score": 90
+    },
+    {
+      "url": "/perumahan/",
+      "score": 90
+    },
+    {
+      "url": "/perumahan/page/2/",
+      "score": 90
+    },
+    {
+      "url": "/perumahan/page/3/",
+      "score": 90
+    },
+    {
+      "url": "/perumahan/page/4/",
+      "score": 90
+    },
+    {
+      "url": "/sidoarjo/",
+      "score": 90
+    },
+    {
+      "url": "/sidoarjo/page/2/",
+      "score": 90
+    },
+    {
+      "url": "/surabaya/",
+      "score": 90
+    },
+    {
+      "url": "/tanah/",
+      "score": 90
+    }
+  ]
+}
